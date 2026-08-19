@@ -1,0 +1,3 @@
+AI-Productivity-Assistant/
+├── index.html          (the complete HTML file with all code)
+└── README.md           (project documentation)
